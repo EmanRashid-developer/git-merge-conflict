@@ -1,0 +1,3 @@
+Application: DevOps Practice
+Message: Welcome to our application
+Status: Active
